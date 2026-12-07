@@ -1,7 +1,7 @@
 package com.acintyo.controller;
 
 import java.util.List;
-import java.util.Optional;
+
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PatchMapping;
@@ -42,7 +42,7 @@ public class TabletController {
 		return tabSer.getAllTablets();
 	}
 	@GetMapping("/{id}")
-	public Optional<Tablet> getTabletById(@PathVariable Long id) {
+	public Tablet getTabletById(@PathVariable Long id) {
 	    return tabSer.getTabletById(id);
 	}
 

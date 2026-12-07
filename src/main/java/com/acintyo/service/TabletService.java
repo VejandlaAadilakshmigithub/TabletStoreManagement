@@ -1,7 +1,7 @@
 package com.acintyo.service;
 
 import java.util.List;
-import java.util.Optional;
+
 
 import com.acintyo.entity.Tablet;
 
@@ -13,7 +13,7 @@ public interface TabletService {
 	
 	List<Tablet> getAllTablets();
 
-	Optional<Tablet> getTabletById(Long id);
+    Tablet getTabletById(Long id);
 	
 	Tablet updateTablet(Long id,Tablet tablet);
 	
